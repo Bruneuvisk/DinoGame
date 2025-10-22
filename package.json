@@ -1,0 +1,18 @@
+{
+  "name": "trex-runner-electron",
+  "version": "1.0.0",
+  "description": "Clone do jogo T-Rex Runner (sem internet do Chrome) como aplicativo desktop com Electron.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build-win": "electron-packager . T-Rex-Runner --platform=win32 --arch=x64 --out=dist --overwrite",
+    "build-linux": "electron-packager . T-Rex-Runner --platform=linux --arch=x64 --out=dist --overwrite",
+    "build-mac": "electron-packager . T-Rex-Runner --platform=darwin --arch=x64 --out=dist --overwrite"
+  },
+  "author": "Você",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>T-Rex Runner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="800" height="200" aria-label="T-Rex Runner"></canvas>
+
+    <div class="hud">
+      <div class="score">SCORE: <span id="score">00000</span></div>
+      <div class="hi">HI: <span id="hiscore">00000</span></div>
+      <button id="btnPause" title="P">⏸</button>
+    </div>
+
+    <div id="help">
+      Espaço / ↑: pular • ↓: abaixar • P: pausar • R: reiniciar
+    </div>
+
+    <!-- Leaderboard -->
+    <div class="board">
+      <div class="board-row">
+        <strong>Leaderboard</strong>
+        <button id="btnRefresh" class="btn">Atualizar</button>
+      </div>
+      <div class="board-row">
+        <input id="playerName" class="input" maxlength="16" placeholder="Seu nome" />
+        <button id="btnSubmit" class="btn">Enviar score</button>
+      </div>
+      <ol id="ranking" class="ranking"></ol>
+      <div class="hint">Defina a URL do backend no renderer.js (LEADERBOARD_URL).</div>
+    </div>
+  </div>
+
+  <script src="sprite.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
